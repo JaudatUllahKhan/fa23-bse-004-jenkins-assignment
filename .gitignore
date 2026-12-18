@@ -1,0 +1,10 @@
+venv/
+venv_old/
+__pycache__/
+.pytest_cache/
+*.pyc
+*.db
+test-report.json
+
+.venv/
+pytest-results.xml
