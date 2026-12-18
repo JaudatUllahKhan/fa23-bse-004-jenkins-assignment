@@ -1,4 +1,4 @@
-﻿
+
 import sqlite3
 from urllib.parse import urlparse
 from flask import Flask, request, render_template_string
@@ -133,7 +133,7 @@ def home():
         title = request.form.get("title", "").strip()
         url = request.form.get("url", "").strip()
 
-        if not all([name, title, url]):   
+        if not all([name, registration, title, url]):   
             message = "All fields are required."
             category = "error"
 
@@ -169,4 +169,3 @@ def home():
 if __name__ == "__main__":
     init_db()
     app.run(debug=True)
-
